@@ -1,0 +1,24 @@
+# Productiflow
+
+> Productiflow builds custom eLearning by monthly subscription. Clients pay a flat fee, submit requests to a queue, and receive branded SCORM packages ready for any LMS. No contracts and no per-learner fees.
+
+## Plans
+- Starter, $1,500/month: template-based modules, one active request, average 5-7 business day turnaround
+- Standard, $3,500/month: custom-coded interactive courses, one active request, average 3-5 business day turnaround
+- Partner, $6,500/month: two active requests, average 1-3 business day turnaround, monthly strategy call
+
+One request is one module of up to about 15 minutes. Contact: hello@productiflow.com
+
+## Pages
+- [Home, pricing, and FAQ](https://productiflow.com/)
+- [SCORM development](https://productiflow.com/scorm-development)
+- [PowerPoint to eLearning](https://productiflow.com/powerpoint-to-elearning)
+
+## Free tools
+- [eLearning cost calculator](https://productiflow.com/elearning-cost-calculator): compares benchmark project cost with a subscription
+- [Training needs check](https://productiflow.com/training-needs-check): six questions to decide whether a course is the right fix
+
+## Guides
+- [SCORM 1.2 vs. 2004](https://productiflow.com/blog/scorm-1-2-vs-2004)
+- [Agency vs. freelancer vs. subscription](https://productiflow.com/blog/elearning-agency-vs-freelancer-vs-subscription)
+- [Why one request at a time works](https://productiflow.com/blog/one-request-at-a-time)

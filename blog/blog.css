@@ -297,3 +297,30 @@
     align-items: flex-start;
   }
 }
+
+/* ---------- Guides and tools ---------- */
+.post-body h3 { font-family: var(--font-headline); font-weight: 700; font-size: 1.125rem; color: var(--charcoal); margin: 28px 0 8px; }
+.post-body article a, .post-body p a, .post-body li a { color: var(--blue); text-decoration: underline; }
+.post-body ul, .post-body ol { margin: 0 0 24px; padding-left: 24px; color: #3d5262; line-height: 1.75; }
+.post-body li { margin-bottom: 8px; }
+.table-scroll { overflow-x: auto; margin: 0 0 16px; }
+.post-body table { width: 100%; min-width: 520px; border-collapse: collapse; font-size: 0.9375rem; line-height: 1.5; }
+.post-body th { text-align: left; font-weight: 500; color: var(--charcoal); border-bottom: 2px solid var(--charcoal); padding: 10px 14px 10px 0; vertical-align: bottom; }
+.post-body td { border-bottom: 1px solid #dfe5e8; padding: 12px 14px 12px 0; vertical-align: top; color: #3d5262; }
+.post-body .src { font-size: 0.8125rem; }
+.tool { background: var(--cream); border-radius: 16px; padding: 28px; margin: 0 0 40px; }
+.tool-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
+.tool label { display: grid; gap: 8px; font-size: 0.9375rem; font-weight: 500; color: var(--charcoal); align-content: end; }
+.tool input, .tool select { font: 400 1rem var(--font-body); color: var(--charcoal); padding: 11px 12px; border: 1px solid #9fb0ba; border-radius: 8px; background: #fff; width: 100%; }
+.tool-out { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin: 24px 0 16px; }
+.tool-out div { background: #fff; border-radius: 12px; padding: 18px 20px; display: grid; gap: 4px; color: var(--charcoal); }
+.tool-out .hi { background: var(--blue); color: #fff; }
+.tool-out span { font-size: 0.875rem; }
+.tool-out strong { font-family: var(--font-headline); font-weight: 800; font-size: 1.875rem; line-height: 1.15; }
+.tool-out small { font-size: 0.8125rem; }
+.post-body .tool-note { font-size: 0.9375rem; margin: 0; }
+.post-body .tool-step { font-size: 0.875rem; margin: 0 0 8px; }
+.post-body .tool-q { margin: 0 0 10px; outline: none; }
+.tool-row { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 20px; }
+.tool-row .btn { min-width: 110px; }
+@media (max-width: 600px) { .tool { padding: 20px; } .tool-grid, .tool-out { grid-template-columns: 1fr; } }

@@ -1,6 +1,12 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://productiflow.com/</loc></url>
-  <url><loc>https://productiflow.com/blog/</loc></url>
-  <url><loc>https://productiflow.com/blog/one-request-at-a-time</loc></url>
+  <url><loc>https://productiflow.com/</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://productiflow.com/elearning-cost-calculator</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://productiflow.com/training-needs-check</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://productiflow.com/scorm-development</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://productiflow.com/powerpoint-to-elearning</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://productiflow.com/blog/</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://productiflow.com/blog/elearning-agency-vs-freelancer-vs-subscription</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://productiflow.com/blog/scorm-1-2-vs-2004</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://productiflow.com/blog/one-request-at-a-time</loc><lastmod>2026-12-30</lastmod></url>
 </urlset>

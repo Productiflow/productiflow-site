@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>eLearning Cost Calculator: Project Quote vs. Subscription | Productiflow</title>
+  <meta name="description" content="Estimate what custom eLearning costs per project using published benchmarks, and compare it with a flat monthly subscription." />
+  <link rel="canonical" href="https://productiflow.com/elearning-cost-calculator" />
+  <meta property="og:title" content="eLearning Cost Calculator: Project Quote vs. Subscription | Productiflow" />
+  <meta property="og:description" content="Estimate what custom eLearning costs per project using published benchmarks, and compare it with a flat monthly subscription." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://productiflow.com/elearning-cost-calculator" />
+  <meta property="og:image" content="https://productiflow.com/og-image.png" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="alternate" type="application/rss+xml" title="Productiflow Blog" href="/feed.xml" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='16' fill='%2333658A'/>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@700;800&family=Manrope:wght@300;400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/styles.css?v=20" />
+  <link rel="stylesheet" href="/blog/blog.css?v=3" />
+  <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://productiflow.com/#org", "name": "Productiflow", "url": "https://productiflow.com/", "logo": "https://productiflow.com/logo.svg", "email": "hello@productiflow.com", "description": "Productiflow builds custom eLearning by monthly subscription. Clients pay a flat fee, submit requests to a queue, and receive SCORM packages ready for any LMS."}, {"@type": "WebApplication", "name": "eLearning Cost Calculator", "description": "Estimate what custom eLearning costs per project using published benchmarks, and compare it with a flat monthly subscription.", "url": "https://productiflow.com/elearning-cost-calculator", "applicationCategory": "BusinessApplication", "operatingSystem": "Any", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "publisher": {"@id": "https://productiflow.com/#org"}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How much does one hour of custom eLearning cost?", "acceptedAnswer": {"@type": "Answer", "text": "The most-cited benchmark, adjusted to 2025 dollars, puts it at about $14,800 for basic content, $27,400 for interactive content, and $74,400 for simulations. Some vendors publish lower prices, around $10,000 to $20,000 per hour."}}, {"@type": "Question", "name": "When is a subscription cheaper than a project quote?", "acceptedAnswer": {"@type": "Answer", "text": "When you have a steady list of courses. If you need one short course a year, a single project or a freelancer will usually cost less. If you have several to build, a flat monthly fee spreads across all of them."}}, {"@type": "Question", "name": "Are there per-learner fees?", "acceptedAnswer": {"@type": "Answer", "text": "Not with Productiflow. You pay the monthly fee and receive the finished SCORM packages, with no per-seat licensing."}}]}]}</script>
+</head>
+<body>
+  <header class="nav-wrapper">
+    <nav class="nav">
+      <a href="/" class="nav-wordmark"><img src="/logo.svg" alt="Productiflow" class="nav-logo" /></a>
+      <div class="nav-links">
+        <a href="/#book-a-call" class="nav-link">Book a Call</a>
+        <a href="/#pricing" class="nav-link">Pricing</a>
+        <a href="/#faq" class="nav-link">FAQs</a>
+      </div>
+      <a href="/#pricing" class="btn btn-orange">Join Now</a>
+      <button class="nav-hamburger" aria-label="Open menu"><span></span><span></span><span></span></button>
+    </nav>
+    <div class="nav-mobile-menu">
+      <a href="/#book-a-call" class="nav-link">Book a Call</a>
+      <a href="/#pricing" class="nav-link">Pricing</a>
+      <a href="/#faq" class="nav-link">FAQs</a>
+      <a href="/#pricing" class="btn btn-orange">Join Now</a>
+    </div>
+  </header>
+  <main>
+  <section class="post-hero">
+    <div class="container container--post">
+      <div class="post-meta"><span class="blog-tag">Free tool</span></div>
+      <h1 class="post-title">What will custom eLearning cost you?</h1>
+      <p class="post-lede">A finished hour of custom eLearning runs from about $14,800 for simple content to $74,400 for simulations, using the most-cited industry benchmark in 2025 dollars. Put in your own numbers to see your total.</p>
+    </div>
+  </section>
+  <article class="post-body">
+    <div class="container container--post">
+
+<form class="tool" id="calc">
+  <div class="tool-grid">
+    <label>How many courses do you need?<input type="number" id="n" min="1" max="200" value="6" inputmode="numeric" /></label>
+    <label>Minutes per course<input type="number" id="m" min="3" max="120" value="15" inputmode="numeric" /></label>
+    <label>Interactivity<select id="l"><option value="14800">Level 1: read, click, quiz</option><option value="27400" selected>Level 2: interactive practice</option><option value="74400">Level 3: simulations, branching</option></select></label>
+    <label>Requests finished per month<input type="number" id="r" min="1" max="8" value="3" inputmode="numeric" /></label>
+  </div>
+  <div class="tool-out" aria-live="polite">
+    <div><span>Project-quote benchmark</span><strong id="o1"></strong><small id="o1s"></small></div>
+    <div class="hi"><span>Standard subscription</span><strong id="o2"></strong><small id="o2s"></small></div>
+  </div>
+  <p class="tool-note" id="verdict"></p>
+</form>
+<h2>How the numbers work</h2>
+<p><strong>Project quote.</strong> Your total minutes, turned into finished hours, times the benchmark rate for the interactivity level you picked.</p>
+<p><strong>Subscription.</strong> One request is one module of up to about 15 minutes, so a 30-minute course counts as two. The calculator divides your requests by how many you expect to finish each month and multiplies by $3,500, the price of our Standard plan. Three a month is a cautious default. Our turnaround is 3 to 5 business days per request, but your review time and the queue also count.</p>
+<h2>What the benchmark says</h2>
+<div class="table-scroll"><table>
+<thead><tr><th>Interactivity</th><th>2010 benchmark, per finished hour</th><th>In 2025 dollars</th><th>Build hours per finished hour</th></tr></thead>
+<tbody>
+<tr><td>Level 1: read, click, quiz</td><td>$10,054</td><td>about $14,800</td><td>79</td></tr>
+<tr><td>Level 2: interactive practice</td><td>$18,583</td><td>about $27,400</td><td>184</td></tr>
+<tr><td>Level 3: simulations, branching</td><td>$50,371</td><td>about $74,400</td><td>490</td></tr>
+</tbody></table></div>
+<p class="src">Source: Chapman Alliance study (2010), with inflation-adjusted figures from <a href="https://trainingcost.com/elearning-development-cost">trainingcost.com</a>.</p>
+<p>Treat these as a starting point. The original study is from 2010, and tools have changed since. Vendors that publish 2026 prices tend to come in lower: Blue Carrot, for example, lists <a href="https://bluecarrot.io/blog/e-learning-content-development-cost-per-hour-explained/">about $10,000 to $20,000 per learning hour</a> depending on interactivity.</p>
+<h2>What pushes the price up</h2>
+<ul>
+<li><strong>Interactivity.</strong> The jump from level 2 to level 3 more than doubles the benchmark.</li>
+<li><strong>Messy source content.</strong> If experts still disagree about the process, someone has to sort that out before anything gets built.</li>
+<li><strong>Review rounds.</strong> Five reviewers who each comment separately cost more than one who collects the feedback.</li>
+<li><strong>Video and voice talent.</strong> Filming is often quoted separately.</li>
+</ul>
+
+<h2>Common questions</h2>
+<h3>How much does one hour of custom eLearning cost?</h3>
+<p>The most-cited benchmark, adjusted to 2025 dollars, puts it at about $14,800 for basic content, $27,400 for interactive content, and $74,400 for simulations. Some vendors publish lower prices, around $10,000 to $20,000 per hour.</p>
+<h3>When is a subscription cheaper than a project quote?</h3>
+<p>When you have a steady list of courses. If you need one short course a year, a single project or a freelancer will usually cost less. If you have several to build, a flat monthly fee spreads across all of them.</p>
+<h3>Are there per-learner fees?</h3>
+<p>Not with Productiflow. You pay the monthly fee and receive the finished SCORM packages, with no per-seat licensing.</p>
+
+      <hr class="post-divider" />
+      <div class="post-cta-block">
+        <p class="post-cta-label">Custom eLearning for a flat monthly fee. Pause or cancel anytime.</p>
+        <a href="/#pricing" class="btn btn-orange">See Pricing</a>
+      </div>
+    </div>
+  </article>
+  </main>
+  <footer class="footer">
+    <div class="footer-inner">
+      <div class="footer-wordmark"><img src="/logo.svg" alt="Productiflow" class="footer-logo" /></div>
+      <div class="footer-copy">&copy; 2026 Productiflow. All rights reserved.</div>
+      <div class="footer-contact"><a href="/billing">Manage subscription</a><a href="mailto:hello@productiflow.com">hello@productiflow.com</a></div>
+    </div>
+    <nav class="footer-res" aria-label="Resources"><a href="/elearning-cost-calculator">eLearning cost calculator</a><a href="/training-needs-check">Training needs check</a><a href="/scorm-development">SCORM development</a><a href="/powerpoint-to-elearning">PowerPoint to eLearning</a><a href="/blog/">Blog</a></nav>
+  </footer>
+  <script>
+    const nav = document.querySelector('.nav-wrapper');
+    window.addEventListener('scroll', () => nav.classList.toggle('scrolled', window.scrollY > 20), { passive: true });
+    document.querySelector('.nav-hamburger').addEventListener('click', () => nav.classList.toggle('menu-open'));
+  </script>
+  <script>
+  (function () {
+    const $ = id => document.getElementById(id), money = x => '$' + Math.round(x).toLocaleString('en-US');
+    function go() {
+      const n = Math.max(1, +$('n').value || 1), m = Math.max(1, +$('m').value || 1), r = Math.max(1, +$('r').value || 1);
+      const hours = n * m / 60, project = hours * +$('l').value, req = n * Math.ceil(m / 15), months = Math.ceil(req / r), sub = months * 3500;
+      $('o1').textContent = money(project); $('o1s').textContent = hours.toFixed(1).replace('.0', '') + ' finished hour' + (hours === 1 ? '' : 's');
+      $('o2').textContent = money(sub); $('o2s').textContent = req + ' request' + (req > 1 ? 's' : '') + ' over ' + months + ' month' + (months > 1 ? 's' : '');
+      $('verdict').textContent = sub < project ? 'On these numbers, the subscription comes out ' + money(project - sub) + ' lower.' : 'On these numbers, a one-off project comes out lower. A subscription makes sense once you have more to build.';
+    }
+    $('calc').addEventListener('input', go); $('calc').addEventListener('submit', e => e.preventDefault()); go();
+  })();
+  </script>
+</body>
+</html>
