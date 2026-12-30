@@ -10,8 +10,12 @@
   <meta property="og:title" content="Productiflow — Custom eLearning, Delivered Fast" />
   <meta property="og:description" content="Productiflow is a subscription-based eLearning service. One request at a time, custom-built to match your brand, delivered in days." />
   <meta property="og:type" content="website" />
-  <meta property="og:url" content="https://productiflow.com" />
+  <meta property="og:url" content="https://productiflow.com/" />
   <meta property="og:image" content="https://productiflow.com/og-image.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="canonical" href="https://productiflow.com/" />
 
   <!-- Favicon placeholder -->
   <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='16' fill='%2333658A'/><text y='.9em' font-size='72' x='50%' text-anchor='middle' fill='%23F7F4EF' font-family='sans-serif' font-weight='bold'>P</text></svg>" />
@@ -21,7 +25,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@700;800&family=Manrope:wght@300;400;500&display=swap" rel="stylesheet" />
 
-  <link rel="stylesheet" href="styles.css?v=15" />
+  <link rel="stylesheet" href="styles.css?v=16" />
 </head>
 <body>
 
@@ -103,17 +107,49 @@
     <div class="container">
       <h2 class="section-heading">See the difference.</h2>
       <p class="section-sub">Generic eLearning templates vs. custom-built courses designed for your brand.</p>
-      <div class="comparison-slider" id="comparisonSlider">
+      <div class="comparison-slider" id="comparisonSlider" role="slider" tabindex="0" aria-label="Compare a generic course with a custom-built one" aria-valuemin="0" aria-valuemax="100" aria-valuenow="50">
         <div class="comparison-before">
-          <div class="comparison-placeholder before-placeholder">
-            <span class="comparison-label">Generic</span>
-            <p class="comparison-desc">suitable for info-heavy courses</p>
+          <div class="cmp cmp-generic">
+            <span class="cmp-tag">Generic</span>
+            <div class="g-bar">Module 3: Customer Service Basics</div>
+            <div class="g-body">
+              <div class="g-copy">
+                <div class="g-title">Handling Returns</div>
+                <ul>
+                  <li>Always greet the customer politely.</li>
+                  <li>Ask for the original receipt.</li>
+                  <li>Refer to your company&rsquo;s return policy.</li>
+                  <li>Escalate to a manager if necessary.</li>
+                  <li>Thank the customer for their business.</li>
+                </ul>
+              </div>
+              <div class="g-stock"><svg viewBox="0 0 120 90" aria-hidden="true"><circle cx="42" cy="34" r="13"/><path d="M18 84c0-20 10-32 24-32s24 12 24 32z"/><circle cx="80" cy="38" r="11"/><path d="M60 84c0-17 8-28 20-28s21 11 21 28z"/></svg></div>
+            </div>
+            <div class="g-foot"><span>Slide 14 of 32</span><span class="g-next">Next &gt;</span></div>
           </div>
         </div>
         <div class="comparison-after">
-          <div class="comparison-placeholder after-placeholder">
-            <span class="comparison-label">Yours</span>
-            <p class="comparison-desc">Custom-built to your brand</p>
+          <div class="cmp cmp-custom">
+            <span class="cmp-tag">Yours</span>
+            <div class="c-bar"><span class="c-brand"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l7 11h-4l4 6H5l4-6H5z"/></svg>Juniper Outfitters</span><span class="c-loc">Front counter, Saturday 2:10 pm</span></div>
+            <div class="c-body">
+              <div class="c-scene"><svg viewBox="0 0 260 240" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
+                <circle cx="196" cy="52" r="26" fill="#F0B65A"/>
+                <path d="M0 150l58-74 40 46 34-38 76 90v66H0z" fill="#7FA08A"/>
+                <path d="M88 116h84v124H88z" fill="none"/>
+                <circle cx="118" cy="104" r="23" fill="#C98B66"/><path d="M94 102c0-20 12-29 25-29s24 9 24 27c-14 0-22-5-27-12-4 8-12 13-22 14z" fill="#4A2F24"/>
+                <path d="M74 206c0-46 17-72 44-72s45 26 45 72z" fill="#C4552D"/><path d="M106 134l12 15 13-15z" fill="#C98B66"/>
+                <path d="M0 196h260v44H0z" fill="#5B3E2B"/><path d="M0 190h260v9H0z" fill="#7A563D"/>
+                <path d="M158 190c0-17 6-26 13-28l3-26h17l2 38 32 7c6 2 8 5 8 9z" fill="#2E4A3B"/><path d="M156 186h78v6h-78z" fill="#E9DFC9"/>
+              </svg></div>
+              <div class="c-panel">
+                <div class="c-quote">&ldquo;These boots split on my second hike. I don&rsquo;t have the receipt.&rdquo;</div>
+                <div class="c-ask">What do you do first?</div>
+                <div class="c-opt">Tell her the policy</div>
+                <div class="c-opt c-opt--on">Look up her Trail Club number</div>
+                <div class="c-opt">Call a manager over</div>
+              </div>
+            </div>
           </div>
         </div>
         <div class="comparison-handle" id="comparisonHandle">
@@ -126,7 +162,7 @@
           </div>
         </div>
       </div>
-      <p class="drag-hint">Drag to compare</p>
+      <p class="drag-hint">Drag to compare. Same lesson, two builds. Sample design for a fictional retailer.</p>
     </div>
   </section>
 
@@ -311,6 +347,6 @@
     </div>
   </footer>
 
-  <script src="script.js?v=5"></script>
+  <script src="script.js?v=6"></script>
 </body>
 </html>

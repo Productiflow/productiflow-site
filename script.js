@@ -17,7 +17,7 @@
 
   /* ---------- Mobile hamburger ---------- */
   const hamburger = document.querySelector('.nav-hamburger');
-  hamburger.addEventListener('click', () => {
+  hamburger?.addEventListener('click', () => {
     navWrapper.classList.toggle('menu-open');
   });
 
@@ -133,7 +133,16 @@
       pct = p;
       afterEl.style.clipPath = `inset(0 0 0 ${p}%)`;
       handle.style.left = `${p}%`;
+      slider.setAttribute('aria-valuenow', Math.round(p));
     }
+
+    slider.addEventListener('keydown', e => {
+      const step = { ArrowLeft: -5, ArrowRight: 5 }[e.key];
+      if (!step) return;
+      e.preventDefault();
+      const rect = slider.getBoundingClientRect();
+      setSliderPct(rect.left + rect.width * (pct + step) / 100);
+    });
 
     // Set initial position
     afterEl.style.clipPath = 'inset(0 0 0 50%)';
