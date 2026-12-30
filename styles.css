@@ -989,3 +989,10 @@ a { text-decoration: none; color: inherit; }
 
   .break-desktop { display: none; }
 }
+
+.footer-contact a + a { margin-left: 24px; }
+.faq-answer a { color: var(--blue); text-decoration: underline; }
+@media (max-width: 768px) {
+  .footer-contact a { display: block; }
+  .footer-contact a + a { margin: 8px 0 0; }
+}
