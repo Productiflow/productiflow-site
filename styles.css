@@ -441,7 +441,7 @@ a { text-decoration: none; color: inherit; }
   width: 100%;
   max-width: 860px;
   margin-inline: auto;
-  height: 420px;
+  aspect-ratio: 860 / 640;
   border-radius: 16px;
   overflow: hidden;
   cursor: col-resize;
@@ -467,53 +467,50 @@ a { text-decoration: none; color: inherit; }
 
 .comparison-before, .comparison-after { isolation: isolate; }
 
-.cmp {
-  position: relative;
-  width: 100%;
-  height: 100%;
-  display: flex;
-  flex-direction: column;
-  text-align: left;
-}
+.comparison-before, .comparison-after { background: #d4d7da; }
+.comparison-after { background: #18332a; }
+.comparison-slider picture { display: contents; }
+.comparison-slider img { width: 100%; height: 100%; object-fit: cover; object-position: top; pointer-events: none; }
 
 .cmp-tag {
   position: absolute;
-  bottom: 14px;
-  z-index: 2;
+  top: 5px;
   font-family: var(--font-body);
   font-weight: 500;
   font-size: 0.75rem;
   padding: 5px 12px;
   border-radius: 999px;
+  color: #fff;
 }
-.cmp-generic .cmp-tag { left: 16px; background: #5d6670; color: #fff; }
-.cmp-custom .cmp-tag { right: 16px; background: var(--orange); color: #fff; }
+.cmp-tag--before { left: 10px; background: #5d6670; }
+.cmp-tag--after { right: 14px; top: 14px; background: var(--orange); }
 
-/* Generic course */
-.cmp-generic { background: #fff; color: #333; font-family: Arial, Helvetica, sans-serif; }
-.g-bar { background: #6f7f8f; color: #fff; padding: 13px 20px; font-size: 0.875rem; }
-.g-body { flex: 1; display: grid; grid-template-columns: 1fr 1fr; gap: 24px; padding: 26px 24px 0; }
-.g-title { font-size: 1.375rem; font-weight: 700; color: #4a5866; margin-bottom: 14px; }
-.g-copy ul { padding-left: 20px; font-size: 0.875rem; line-height: 1.5; }
-.g-copy li { margin-bottom: 8px; }
-.g-stock { background: #e3e7eb; height: 210px; display: flex; align-items: flex-end; justify-content: center; }
-.g-stock svg { width: 78%; fill: #b4bdc6; }
-.g-foot { display: flex; justify-content: flex-end; align-items: center; gap: 18px; padding: 12px 20px; background: #eceff1; font-size: 0.75rem; color: #5d6670; }
-.g-next { background: #6f7f8f; color: #fff; padding: 6px 14px; }
-
-/* Custom course */
-.cmp-custom { background: #F3EAD9; color: #2E4A3B; font-family: var(--font-body); }
-.c-bar { display: flex; justify-content: space-between; align-items: center; padding: 13px 20px; background: #2E4A3B; color: #F3EAD9; font-size: 0.8125rem; }
-.c-brand { display: flex; align-items: center; gap: 8px; font-family: var(--font-headline); font-weight: 700; font-size: 1rem; }
-.c-brand svg { width: 20px; fill: #F0B65A; }
-.c-body { flex: 1; min-height: 0; display: grid; grid-template-columns: 1fr 1fr; }
-.c-scene { min-height: 0; display: flex; align-items: flex-end; background: #DCE6D8; }
-.c-scene svg { width: 100%; height: 100%; }
-.c-panel { padding: 22px 24px 52px 40px; display: flex; flex-direction: column; justify-content: center; gap: 9px; }
-.c-quote { font-family: var(--font-headline); font-weight: 700; font-size: 1.1875rem; line-height: 1.3; }
-.c-ask { font-weight: 500; font-size: 0.875rem; margin-top: 4px; }
-.c-opt { background: #fff; border: 2px solid #d9ccb3; border-radius: 10px; padding: 10px 14px; font-size: 0.875rem; font-weight: 500; }
-.c-opt--on { background: #C4552D; border-color: #C4552D; color: #fff; }
+.cmp-lists {
+  max-width: 860px;
+  margin: 40px auto 0;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 24px;
+  text-align: left;
+}
+.cmp-list { background: var(--warm-white); border-radius: 16px; padding: 28px; }
+.cmp-list h3 { font-family: var(--font-headline); font-weight: 800; font-size: 1.25rem; color: var(--charcoal); margin-bottom: 16px; }
+.cmp-list ul { list-style: none; display: grid; gap: 12px; }
+.cmp-list li { position: relative; padding-left: 32px; font-size: 0.9375rem; line-height: 1.5; color: #4a6070; }
+.cmp-list li::before {
+  content: '';
+  position: absolute;
+  left: 0;
+  top: 1px;
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  background: #98a4ae url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='white' stroke-width='3.5' stroke-linecap='round'%3E%3Cpath d='M7 7l10 10M17 7L7 17'/%3E%3C/svg%3E") center / 12px no-repeat;
+}
+.cmp-list--after li { color: var(--charcoal); font-weight: 500; }
+.cmp-list--after li::before {
+  background: var(--orange) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='white' stroke-width='3.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 13l4 4L19 7'/%3E%3C/svg%3E") center / 12px no-repeat;
+}
 
 .comparison-handle {
   position: absolute;
@@ -964,21 +961,8 @@ a { text-decoration: none; color: inherit; }
     justify-content: center;
   }
 
-  .comparison-slider { height: 400px; }
-  .g-bar, .c-bar { padding: 11px 12px; }
-  .g-bar { font-size: 0.75rem; }
-  .g-body { grid-template-columns: 1fr; padding: 18px 14px 0; }
-  .g-copy { max-width: 46%; }
-  .g-title { font-size: 1rem; }
-  .g-copy ul { font-size: 0.75rem; padding-left: 14px; }
-  .g-stock, .c-loc { display: none; }
-  .c-bar { justify-content: flex-end; }
-  .c-brand { font-size: 0.8125rem; gap: 5px; }
-  .c-panel { padding: 12px 12px 48px 28px; gap: 7px; }
-  .c-quote { font-size: 0.875rem; }
-  .c-ask { font-size: 0.75rem; }
-  .c-opt { font-size: 0.75rem; padding: 7px 9px; }
-  .drag-hint { padding-inline: 16px; }
+  .cmp-lists { gap: 12px; }
+  .cmp-list { padding: 20px 16px; }
 
   .footer-inner {
     grid-template-columns: 1fr;
@@ -995,4 +979,13 @@ a { text-decoration: none; color: inherit; }
 @media (max-width: 768px) {
   .footer-contact a { display: block; }
   .footer-contact a + a { margin: 8px 0 0; }
+}
+@media (max-width: 600px) {
+  .comparison-slider { aspect-ratio: auto; height: 540px; }
+  .comparison-before img { object-fit: contain; object-position: center; }
+  .comparison-before { background: #2b2e31; }
+  .cmp-list { padding: 18px 12px; }
+  .cmp-list h3 { font-size: 1rem; }
+  .cmp-list li { font-size: 0.8125rem; padding-left: 24px; }
+  .cmp-list li::before { width: 16px; height: 16px; background-size: 10px; top: 2px; }
 }

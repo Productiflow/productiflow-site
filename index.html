@@ -25,7 +25,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@700;800&family=Manrope:wght@300;400;500&display=swap" rel="stylesheet" />
 
-  <link rel="stylesheet" href="styles.css?v=17" />
+  <link rel="stylesheet" href="styles.css?v=18" />
 </head>
 <body>
 
@@ -109,48 +109,15 @@
       <p class="section-sub">Generic eLearning templates vs. custom-built courses designed for your brand.</p>
       <div class="comparison-slider" id="comparisonSlider" role="slider" tabindex="0" aria-label="Compare a generic course with a custom-built one" aria-valuemin="0" aria-valuemax="100" aria-valuenow="50">
         <div class="comparison-before">
-          <div class="cmp cmp-generic">
-            <span class="cmp-tag">Generic</span>
-            <div class="g-bar">Module 3: Customer Service Basics</div>
-            <div class="g-body">
-              <div class="g-copy">
-                <div class="g-title">Handling Returns</div>
-                <ul>
-                  <li>Always greet the customer politely.</li>
-                  <li>Ask for the original receipt.</li>
-                  <li>Refer to your company&rsquo;s return policy.</li>
-                  <li>Escalate to a manager if necessary.</li>
-                  <li>Thank the customer for their business.</li>
-                </ul>
-              </div>
-              <div class="g-stock"><svg viewBox="0 0 120 90" aria-hidden="true"><circle cx="42" cy="34" r="13"/><path d="M18 84c0-20 10-32 24-32s24 12 24 32z"/><circle cx="80" cy="38" r="11"/><path d="M60 84c0-17 8-28 20-28s21 11 21 28z"/></svg></div>
-            </div>
-            <div class="g-foot"><span>Slide 14 of 32</span><span class="g-next">Next &gt;</span></div>
-          </div>
+          <img src="/images/course-before.webp" width="860" height="640" loading="lazy" draggable="false" alt="A generic Excel course slide: a wall of bullets, a blurry screenshot and a stock character, inside a click-next player" />
+          <span class="cmp-tag cmp-tag--before">Generic</span>
         </div>
         <div class="comparison-after">
-          <div class="cmp cmp-custom">
-            <span class="cmp-tag">Yours</span>
-            <div class="c-bar"><span class="c-brand"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l7 11h-4l4 6H5l4-6H5z"/></svg>Juniper Outfitters</span><span class="c-loc">Front counter, Saturday 2:10 pm</span></div>
-            <div class="c-body">
-              <div class="c-scene"><svg viewBox="0 0 260 240" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
-                <circle cx="196" cy="52" r="26" fill="#F0B65A"/>
-                <path d="M0 150l58-74 40 46 34-38 76 90v66H0z" fill="#7FA08A"/>
-                <path d="M88 116h84v124H88z" fill="none"/>
-                <circle cx="118" cy="104" r="23" fill="#C98B66"/><path d="M94 102c0-20 12-29 25-29s24 9 24 27c-14 0-22-5-27-12-4 8-12 13-22 14z" fill="#4A2F24"/>
-                <path d="M74 206c0-46 17-72 44-72s45 26 45 72z" fill="#C4552D"/><path d="M106 134l12 15 13-15z" fill="#C98B66"/>
-                <path d="M0 196h260v44H0z" fill="#5B3E2B"/><path d="M0 190h260v9H0z" fill="#7A563D"/>
-                <path d="M158 190c0-17 6-26 13-28l3-26h17l2 38 32 7c6 2 8 5 8 9z" fill="#2E4A3B"/><path d="M156 186h78v6h-78z" fill="#E9DFC9"/>
-              </svg></div>
-              <div class="c-panel">
-                <div class="c-quote">&ldquo;These boots split on my second hike. I don&rsquo;t have the receipt.&rdquo;</div>
-                <div class="c-ask">What do you do first?</div>
-                <div class="c-opt">Tell her the policy</div>
-                <div class="c-opt c-opt--on">Look up her Trail Club number</div>
-                <div class="c-opt">Call a manager over</div>
-              </div>
-            </div>
-          </div>
+          <picture>
+            <source media="(max-width: 600px)" srcset="/images/course-after-mobile.webp" />
+            <img src="/images/course-after.webp" width="860" height="640" loading="lazy" draggable="false" alt="A custom Excel course: learners click the right part of a realistic Excel screen and get instant feedback" />
+          </picture>
+          <span class="cmp-tag cmp-tag--after">Yours</span>
         </div>
         <div class="comparison-handle" id="comparisonHandle">
           <div class="handle-line"></div>
@@ -162,7 +129,29 @@
           </div>
         </div>
       </div>
-      <p class="drag-hint">Drag to compare. Same lesson, two builds. Sample design for a fictional retailer.</p>
+      <p class="drag-hint">Drag to compare</p>
+      <div class="cmp-lists">
+        <div class="cmp-list cmp-list--before">
+          <h3>Generic course</h3>
+          <ul>
+            <li>Fixed slides that shrink on a phone</li>
+            <li>Stock template that looks like everyone else&rsquo;s</li>
+            <li>Bullets to read and click past</li>
+            <li>No practice until the final quiz</li>
+            <li>Blurry screenshots and stock characters</li>
+          </ul>
+        </div>
+        <div class="cmp-list cmp-list--after">
+          <h3>Your course</h3>
+          <ul>
+            <li>Adapts to phone, tablet, and desktop</li>
+            <li>Designed around your brand</li>
+            <li>Hands-on practice in realistic screens</li>
+            <li>Instant feedback on every answer</li>
+            <li>Crisp visuals built for the topic</li>
+          </ul>
+        </div>
+      </div>
     </div>
   </section>
 
