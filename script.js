@@ -119,60 +119,107 @@
 
   /* ---------- Before/After Comparison Slider ---------- */
   const slider = document.getElementById('comparisonSlider');
-  const afterEl = slider?.querySelector('.comparison-after');
-  const handle  = document.getElementById('comparisonHandle');
 
-  if (slider && afterEl && handle) {
-    let isDragging = false;
-    let pct = 50;
+  if (slider) {
+    const afterEl = slider.querySelector('.comparison-after');
+    const handle  = document.getElementById('comparisonHandle');
+    const icon    = handle.querySelector('.handle-icon');
+    const frame   = document.getElementById('courseDemo');
+    const tryBtn  = document.getElementById('courseTry');
+    const calm    = matchMedia('(prefers-reduced-motion: reduce)').matches;
+    let pct = 50, dragging = false, touched = false, inView = false, anim = 0;
 
-    function setSliderPct(x) {
-      const rect = slider.getBoundingClientRect();
-      let p = ((x - rect.left) / rect.width) * 100;
-      p = Math.max(4, Math.min(96, p));
-      pct = p;
-      afterEl.style.clipPath = `inset(0 0 0 ${p}%)`;
-      handle.style.left = `${p}%`;
-      slider.setAttribute('aria-valuenow', Math.round(p));
+    const demo = () => { try { return frame.contentWindow.courseDemo; } catch (e) { return null; } };
+
+    function setPct(p) {
+      pct = Math.max(0, Math.min(100, p));
+      afterEl.style.clipPath = `inset(0 0 0 ${pct}%)`;
+      handle.style.left = `${pct}%`;
+      // The line reaches the edge; the round grip stays fully visible.
+      const w = slider.clientWidth, x = w * pct / 100, r = 26;
+      icon.style.transform = `translateX(${Math.max(r, Math.min(w - r, x)) - x}px)`;
+      handle.setAttribute('aria-valuenow', Math.round(pct));
     }
 
-    slider.addEventListener('keydown', e => {
-      const step = { ArrowLeft: -5, ArrowRight: 5 }[e.key];
-      if (!step) return;
-      e.preventDefault();
+    function slideTo(to, ms) {
+      const from = pct, id = ++anim;
+      if (calm) return setPct(to);
+      let t0 = null;
+      requestAnimationFrame(function f(t) {
+        if (id !== anim) return;
+        t0 ??= t;
+        const k = Math.min(1, (t - t0) / ms);
+        setPct(from + (to - from) * (k < 0.5 ? 2 * k * k : 1 - Math.pow(-2 * k + 2, 2) / 2));
+        if (k < 1) requestAnimationFrame(f);
+      });
+    }
+
+    function tour() {
+      if (inView && !calm && !slider.classList.contains('is-live')) demo()?.play();
+    }
+
+    function setLive(on) {
+      slider.classList.toggle('is-live', on);
+      frame.tabIndex = on ? 0 : -1;
+      if (on) demo()?.stop(); else tour();
+    }
+
+    const fromEvent = e => {
       const rect = slider.getBoundingClientRect();
-      setSliderPct(rect.left + rect.width * (pct + step) / 100);
+      setPct((e.clientX - rect.left) / rect.width * 100);
+    };
+
+    slider.addEventListener('pointerdown', e => {
+      if (e.button || e.target === tryBtn) return;
+      dragging = touched = true;
+      anim++;
+      slider.classList.add('is-dragging');
+      slider.setPointerCapture(e.pointerId);
+      fromEvent(e);
     });
+    slider.addEventListener('pointermove', e => { if (dragging) fromEvent(e); });
+    ['pointerup', 'pointercancel'].forEach(n => slider.addEventListener(n, () => {
+      dragging = false;
+      slider.classList.remove('is-dragging');
+    }));
 
-    // Set initial position
-    afterEl.style.clipPath = 'inset(0 0 0 50%)';
-    handle.style.left = '50%';
-
-    slider.addEventListener('mousedown', e => {
-      isDragging = true;
-      setSliderPct(e.clientX);
+    handle.addEventListener('keydown', e => {
+      const to = { ArrowLeft: pct - 5, ArrowRight: pct + 5, Home: 0, End: 100 }[e.key];
+      if (to === undefined) return;
       e.preventDefault();
+      touched = true;
+      anim++;
+      setPct(to);
     });
 
-    window.addEventListener('mousemove', e => {
-      if (!isDragging) return;
-      setSliderPct(e.clientX);
+    tryBtn.addEventListener('click', () => {
+      touched = true;
+      slideTo(0, 500);
+      setLive(true);
     });
 
-    window.addEventListener('mouseup', () => { isDragging = false; });
+    window.addEventListener('resize', () => setPct(pct), { passive: true });
+    window.addEventListener('message', e => {
+      if (e.origin === location.origin && e.data === 'course-demo-ready') tour();
+    });
 
-    // Touch
-    slider.addEventListener('touchstart', e => {
-      isDragging = true;
-      setSliderPct(e.touches[0].clientX);
-    }, { passive: true });
-
-    window.addEventListener('touchmove', e => {
-      if (!isDragging) return;
-      setSliderPct(e.touches[0].clientX);
-    }, { passive: true });
-
-    window.addEventListener('touchend', () => { isDragging = false; });
+    if ('IntersectionObserver' in window && !calm) {
+      setPct(100);
+      new IntersectionObserver(([entry]) => {
+        const was = inView;
+        inView = entry.intersectionRatio >= 0.5;
+        if (inView && !was) {
+          tour();
+          // Show the generic course first, then reveal the custom one.
+          if (!touched) setTimeout(() => { if (!touched && pct === 100) slideTo(0, 2200); }, 1800);
+        } else if (!inView && was) {
+          setLive(false);
+          demo()?.stop();
+        }
+      }, { threshold: [0, 0.5] }).observe(slider);
+    } else {
+      setPct(50);
+    }
   }
 
 
