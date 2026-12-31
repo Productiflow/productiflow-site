@@ -16,7 +16,7 @@ One request is one module of up to about 15 minutes. Contact: hello@productiflow
 
 ## Free tools
 - [eLearning cost calculator](https://productiflow.com/elearning-cost-calculator): compares published agency prices with a Productiflow subscription
-- [Training needs check](https://productiflow.com/training-needs-check): six questions to decide whether a course is the right fix
+- [Training needs check](https://productiflow.com/training-needs-check): six questions to find out what training to build first
 
 ## Guides
 - [SCORM 1.2 vs. 2004](https://productiflow.com/blog/scorm-1-2-vs-2004)

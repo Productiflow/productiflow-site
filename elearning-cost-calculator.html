@@ -19,7 +19,7 @@
   <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@700;800&family=Manrope:wght@300;400;500&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="/styles.css?v=21" />
   <link rel="stylesheet" href="/blog/blog.css?v=4" />
-  <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://productiflow.com/#org", "name": "Productiflow", "url": "https://productiflow.com/", "logo": "https://productiflow.com/logo.svg", "email": "hello@productiflow.com", "description": "Productiflow builds custom eLearning by monthly subscription. Clients pay a flat fee, submit requests to a queue, and receive SCORM packages ready for any LMS."}, {"@type": "WebApplication", "name": "eLearning Cost Calculator", "description": "See what custom eLearning costs at an agency, what the same courses cost with a Productiflow subscription, and how much you would save.", "url": "https://productiflow.com/elearning-cost-calculator", "applicationCategory": "BusinessApplication", "operatingSystem": "Any", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "publisher": {"@id": "https://productiflow.com/#org"}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How much does custom eLearning cost?", "acceptedAnswer": {"@type": "Answer", "text": "At an agency, published 2026 prices start at about $2,500 for a short course, $5,000 for a full course, and $15,000 for an in-depth program. With Productiflow, you pay a flat $1,500 to $6,500 a month, depending on your plan."}}, {"@type": "Question", "name": "What if I only need one short course?", "acceptedAnswer": {"@type": "Answer", "text": "A one-off project may cost less. The subscription pays off when you have a few things to build, and requests can include updates, job aids, and assessments as well as courses."}}, {"@type": "Question", "name": "Do I pay for each employee who takes the course?", "acceptedAnswer": {"@type": "Answer", "text": "No. You pay the monthly fee and get the finished files. Train 10 people or 10,000 for the same price."}}, {"@type": "Question", "name": "What happens when my list is done?", "acceptedAnswer": {"@type": "Answer", "text": "Cancel or pause. There's no contract, and the finished courses are yours to keep using."}}]}]}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://productiflow.com/#org", "name": "Productiflow", "url": "https://productiflow.com/", "logo": "https://productiflow.com/logo.svg", "email": "hello@productiflow.com", "description": "Productiflow builds custom eLearning by monthly subscription. Clients pay a flat fee, submit requests to a queue, and receive SCORM packages ready for any LMS."}, {"@type": "WebApplication", "name": "eLearning Cost Calculator", "description": "See what custom eLearning costs at an agency, what the same courses cost with a Productiflow subscription, and how much you would save.", "url": "https://productiflow.com/elearning-cost-calculator", "applicationCategory": "BusinessApplication", "operatingSystem": "Any", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "publisher": {"@id": "https://productiflow.com/#org"}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How much does custom eLearning cost?", "acceptedAnswer": {"@type": "Answer", "text": "At an agency, published 2026 prices start at about $2,500 for a short course, $5,000 for a full course, and $15,000 for an in-depth program. With Productiflow, you pay a flat $1,500 to $6,500 a month, depending on your plan."}}, {"@type": "Question", "name": "What can I send besides courses?", "acceptedAnswer": {"@type": "Answer", "text": "Job aids, assessments, interactive scenarios, and updates to courses you already have. They're all covered by the same monthly price."}}, {"@type": "Question", "name": "Do I pay for each employee who takes the course?", "acceptedAnswer": {"@type": "Answer", "text": "No. You pay the monthly fee and get the finished files. Train 10 people or 10,000 for the same price."}}, {"@type": "Question", "name": "What happens when my list is done?", "acceptedAnswer": {"@type": "Answer", "text": "Cancel or pause. There's no contract, and the finished courses are yours to keep using."}}]}]}</script>
 </head>
 <body>
   <header class="nav-wrapper">
@@ -70,7 +70,7 @@
     </div>
     <p class="save-t" id="t"></p>
     <div class="cta-row"><a href="https://buy.stripe.com/cNi5kC7Uw9yt9zqdyLcwg01" class="btn btn-orange btn-lg">Start for $3,500 a month</a><a href="https://calendar.app.google/dEnu5rEbyfc78Dqv7" target="_blank" rel="noopener" class="btn btn-outline btn-lg">Book a free 20-minute call</a></div>
-    <p class="save-f">No contract. Pause or cancel anytime. <a href="/#pricing">Compare all plans</a></p>
+    <p class="save-f">No contract. Cancel anytime. <a href="#how">How we calculate this</a></p>
   </div>
 </form>
 
@@ -84,19 +84,20 @@
 <tr><td>Plans change</td><td>Renegotiate the project</td><td>Reorder your list, pause, or cancel</td></tr>
 </tbody></table></div>
 
-<h2>Where these numbers come from</h2>
-<p><strong>Agency price.</strong> We used the low end of <a href="https://bluecarrot.io/blog/e-learning-content-development-cost-per-hour-explained/">one agency's published 2026 prices</a>: $2,500 for a short course, $5,000 for a full course, and $15,000 for an in-depth program. Many agencies charge more, and some charge less. If you have a real quote, use that.</p>
-<p><strong>Productiflow price.</strong> The Standard plan is $3,500 a month, and we expect to finish about three requests in that time. A short course is one request, a full course is two, and an in-depth program is four. Your actual pace depends on how complex the work is and how quickly you review it.</p>
+<h2 id="how">How we calculate your savings</h2>
+<p><strong>Agency price.</strong> We used the low end of <a href="https://bluecarrot.io/blog/e-learning-content-development-cost-per-hour-explained/">one agency's published 2026 prices</a>: $2,500 for a short course, $5,000 for a full course, and $15,000 for an in-depth program. Prices vary, so if you have a real quote, use that.</p>
+<p><strong>Productiflow price.</strong> We count each $3,500 month of the Standard plan as covering about three requests. A short course is one request, a full course is two, and an in-depth program is four. The number that fits in a month varies with complexity and review time.</p>
 
 <h2>Common questions</h2>
 <h3>How much does custom eLearning cost?</h3>
 <p>At an agency, published 2026 prices start at about $2,500 for a short course, $5,000 for a full course, and $15,000 for an in-depth program. With Productiflow, you pay a flat $1,500 to $6,500 a month, depending on your plan.</p>
-<h3>What if I only need one short course?</h3>
-<p>A one-off project may cost less. The subscription pays off when you have a few things to build, and requests can include updates, job aids, and assessments as well as courses.</p>
+<h3>What can I send besides courses?</h3>
+<p>Job aids, assessments, interactive scenarios, and updates to courses you already have. They're all covered by the same monthly price.</p>
 <h3>Do I pay for each employee who takes the course?</h3>
 <p>No. You pay the monthly fee and get the finished files. Train 10 people or 10,000 for the same price.</p>
 <h3>What happens when my list is done?</h3>
 <p>Cancel or pause. There's no contract, and the finished courses are yours to keep using.</p>
+
 
       <aside class="cta-card">
         <h2>Ready to get your first course built?</h2>
@@ -137,14 +138,22 @@
       $('av').textContent = req ? money(agency) : '$0'; $('pv').textContent = money(us);
       if (!req) { $('k').textContent = 'Add a course above'; $('s').textContent = 'to see your savings'; $('t').textContent = ''; return; }
       const spare = months * PACE - req;
+      const pct = () => Math.round(save / agency * 100) + '% less, with no per-learner fees.';
       if (save > 0) {
         $('k').textContent = 'With Productiflow, you\u2019d save about';
         $('s').textContent = money(save);
-        $('t').textContent = 'That\u2019s ' + Math.round(save / agency * 100) + '% less. We\u2019d expect to finish this list in about ' + pl(months, 'month') + (spare ? ', with room for ' + pl(spare, 'more request') + '.' : '.');
+        $('t').textContent = 'That\u2019s ' + pct() + (spare ? ' You\u2019d also have room for about ' + pl(spare, 'more request') + ' at no extra cost.' : '');
+      } else if (!quote) {
+        const full = agency + spare * PRICE.a;
+        $('k').textContent = 'Use your full month and you\u2019d save about';
+        $('s').textContent = money(full - us);
+        $('al').textContent = 'Agency, ' + (req + spare) + ' courses'; $('av').textContent = money(full);
+        $('ab').style.width = '100%'; $('pb').style.width = us / full * 100 + '%';
+        $('t').textContent = 'Your $3,500 covers this course and about ' + spare + ' more short ones. An agency would charge about ' + money(full) + ' for all ' + (req + spare) + '.';
       } else {
-        $('k').textContent = 'For this list alone';
-        $('s').textContent = save < 0 ? 'an agency may cost less' : 'the cost is about the same';
-        $('t').textContent = spare ? 'Your ' + (months === 1 ? 'month' : 'subscription') + ' would have room for about ' + pl(spare, 'more request') + ' at no extra cost. Add what else you need and compare again.' : 'Add what else you need and compare again.';
+        $('k').textContent = 'Let\u2019s look at that quote';
+        $('s').textContent = 'together';
+        $('t').textContent = 'Book a free call and we\u2019ll go through what it includes: revisions, final files, per-learner fees, and what happens when something changes.';
       }
     }
     document.querySelectorAll('.stepper button').forEach(b => b.addEventListener('click', () => { const i = $(b.dataset.for); i.value = Math.min(99, Math.max(0, (+i.value || 0) + +b.dataset.d)); go(); }));
