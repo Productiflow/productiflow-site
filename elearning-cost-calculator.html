@@ -3,11 +3,11 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>eLearning Cost Calculator: Project Quote vs. Subscription | Productiflow</title>
-  <meta name="description" content="Estimate what custom eLearning costs per project using published benchmarks, and compare it with a flat monthly subscription." />
+  <title>eLearning Cost Calculator: Agency vs. Productiflow</title>
+  <meta name="description" content="See what custom eLearning costs at an agency, what the same courses cost with a Productiflow subscription, and how much you would save." />
   <link rel="canonical" href="https://productiflow.com/elearning-cost-calculator" />
-  <meta property="og:title" content="eLearning Cost Calculator: Project Quote vs. Subscription | Productiflow" />
-  <meta property="og:description" content="Estimate what custom eLearning costs per project using published benchmarks, and compare it with a flat monthly subscription." />
+  <meta property="og:title" content="eLearning Cost Calculator: Agency vs. Productiflow" />
+  <meta property="og:description" content="See what custom eLearning costs at an agency, what the same courses cost with a Productiflow subscription, and how much you would save." />
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://productiflow.com/elearning-cost-calculator" />
   <meta property="og:image" content="https://productiflow.com/og-image.png" />
@@ -17,9 +17,9 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@700;800&family=Manrope:wght@300;400;500&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="/styles.css?v=20" />
-  <link rel="stylesheet" href="/blog/blog.css?v=3" />
-  <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://productiflow.com/#org", "name": "Productiflow", "url": "https://productiflow.com/", "logo": "https://productiflow.com/logo.svg", "email": "hello@productiflow.com", "description": "Productiflow builds custom eLearning by monthly subscription. Clients pay a flat fee, submit requests to a queue, and receive SCORM packages ready for any LMS."}, {"@type": "WebApplication", "name": "eLearning Cost Calculator", "description": "Estimate what custom eLearning costs per project using published benchmarks, and compare it with a flat monthly subscription.", "url": "https://productiflow.com/elearning-cost-calculator", "applicationCategory": "BusinessApplication", "operatingSystem": "Any", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "publisher": {"@id": "https://productiflow.com/#org"}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How much does one hour of custom eLearning cost?", "acceptedAnswer": {"@type": "Answer", "text": "The most-cited benchmark, adjusted to 2025 dollars, puts it at about $14,800 for basic content, $27,400 for interactive content, and $74,400 for simulations. Some vendors publish lower prices, around $10,000 to $20,000 per hour."}}, {"@type": "Question", "name": "When is a subscription cheaper than a project quote?", "acceptedAnswer": {"@type": "Answer", "text": "When you have a steady list of courses. If you need one short course a year, a single project or a freelancer will usually cost less. If you have several to build, a flat monthly fee spreads across all of them."}}, {"@type": "Question", "name": "Are there per-learner fees?", "acceptedAnswer": {"@type": "Answer", "text": "Not with Productiflow. You pay the monthly fee and receive the finished SCORM packages, with no per-seat licensing."}}]}]}</script>
+  <link rel="stylesheet" href="/styles.css?v=21" />
+  <link rel="stylesheet" href="/blog/blog.css?v=4" />
+  <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://productiflow.com/#org", "name": "Productiflow", "url": "https://productiflow.com/", "logo": "https://productiflow.com/logo.svg", "email": "hello@productiflow.com", "description": "Productiflow builds custom eLearning by monthly subscription. Clients pay a flat fee, submit requests to a queue, and receive SCORM packages ready for any LMS."}, {"@type": "WebApplication", "name": "eLearning Cost Calculator", "description": "See what custom eLearning costs at an agency, what the same courses cost with a Productiflow subscription, and how much you would save.", "url": "https://productiflow.com/elearning-cost-calculator", "applicationCategory": "BusinessApplication", "operatingSystem": "Any", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "publisher": {"@id": "https://productiflow.com/#org"}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How much does custom eLearning cost?", "acceptedAnswer": {"@type": "Answer", "text": "At an agency, published 2026 prices start at about $2,500 for a short course, $5,000 for a full course, and $15,000 for an in-depth program. With Productiflow, you pay a flat $1,500 to $6,500 a month, depending on your plan."}}, {"@type": "Question", "name": "What if I only need one short course?", "acceptedAnswer": {"@type": "Answer", "text": "A one-off project may cost less. The subscription pays off when you have a few things to build, and requests can include updates, job aids, and assessments as well as courses."}}, {"@type": "Question", "name": "Do I pay for each employee who takes the course?", "acceptedAnswer": {"@type": "Answer", "text": "No. You pay the monthly fee and get the finished files. Train 10 people or 10,000 for the same price."}}, {"@type": "Question", "name": "What happens when my list is done?", "acceptedAnswer": {"@type": "Answer", "text": "Cancel or pause. There's no contract, and the finished courses are yours to keep using."}}]}]}</script>
 </head>
 <body>
   <header class="nav-wrapper">
@@ -43,61 +43,68 @@
   <main>
   <section class="post-hero">
     <div class="container container--post">
-      <div class="post-meta"><span class="blog-tag">Free tool</span></div>
-      <h1 class="post-title">What will custom eLearning cost you?</h1>
-      <p class="post-lede">A finished hour of custom eLearning runs from about $14,800 for simple content to $74,400 for simulations, using the most-cited industry benchmark in 2025 dollars. Put in your own numbers to see your total.</p>
+      <div class="post-meta"><span class="blog-tag">Savings calculator</span></div>
+      <h1 class="post-title">See how much you'd save with Productiflow</h1>
+      <p class="post-lede">Agencies charge by the course, and the bill climbs with every one you add. Productiflow is a flat $3,500 a month. Tell us what you need built and compare.</p>
     </div>
   </section>
   <article class="post-body">
     <div class="container container--post">
 
 <form class="tool" id="calc">
-  <div class="tool-grid">
-    <label>How many courses do you need?<input type="number" id="n" min="1" max="200" value="6" inputmode="numeric" /></label>
-    <label>Minutes per course<input type="number" id="m" min="3" max="120" value="15" inputmode="numeric" /></label>
-    <label>Interactivity<select id="l"><option value="14800">Level 1: read, click, quiz</option><option value="27400" selected>Level 2: interactive practice</option><option value="74400">Level 3: simulations, branching</option></select></label>
-    <label>Requests finished per month<input type="number" id="r" min="1" max="8" value="3" inputmode="numeric" /></label>
+  <h2 class="tool-h">What do you need built?</h2>
+  <div class="picks">
+    <div class="pick"><div><strong id="name-a">Short courses</strong><span>One policy, product, or task. Example: how to process a return.</span></div><div class="stepper"><button type="button" data-for="a" data-d="-1" aria-label="Fewer: Short courses">&minus;</button><input type="number" id="a" min="0" max="99" value="4" inputmode="numeric" aria-labelledby="name-a" /><button type="button" data-for="a" data-d="1" aria-label="More: Short courses">+</button></div></div>
+    <div class="pick"><div><strong id="name-b">Full courses</strong><span>A whole process or skill. Example: new-hire orientation.</span></div><div class="stepper"><button type="button" data-for="b" data-d="-1" aria-label="Fewer: Full courses">&minus;</button><input type="number" id="b" min="0" max="99" value="2" inputmode="numeric" aria-labelledby="name-b" /><button type="button" data-for="b" data-d="1" aria-label="More: Full courses">+</button></div></div>
+    <div class="pick"><div><strong id="name-c">In-depth programs</strong><span>A bigger skill with realistic practice. Example: sales or manager training.</span></div><div class="stepper"><button type="button" data-for="c" data-d="-1" aria-label="Fewer: In-depth programs">&minus;</button><input type="number" id="c" min="0" max="99" value="1" inputmode="numeric" aria-labelledby="name-c" /><button type="button" data-for="c" data-d="1" aria-label="More: In-depth programs">+</button></div></div>
   </div>
-  <div class="tool-out" aria-live="polite">
-    <div><span>Project-quote benchmark</span><strong id="o1"></strong><small id="o1s"></small></div>
-    <div class="hi"><span>Standard subscription</span><strong id="o2"></strong><small id="o2s"></small></div>
+  <label class="quote">Already have an agency quote? Enter the total to compare it instead (optional)<input type="text" id="q" inputmode="numeric" placeholder="$" autocomplete="off" /></label>
+  <div class="save">
+    <div aria-live="polite">
+      <p class="save-k" id="k"></p>
+      <p class="save-n" id="s"></p>
+    </div>
+    <div class="bars">
+      <div class="bar"><span id="al">Typical agency</span><div><i id="ab"></i></div><strong id="av"></strong></div>
+      <div class="bar us"><span>Productiflow</span><div><i id="pb"></i></div><strong id="pv"></strong></div>
+    </div>
+    <p class="save-t" id="t"></p>
+    <div class="cta-row"><a href="https://buy.stripe.com/cNi5kC7Uw9yt9zqdyLcwg01" class="btn btn-orange btn-lg">Start for $3,500 a month</a><a href="https://calendar.app.google/dEnu5rEbyfc78Dqv7" target="_blank" rel="noopener" class="btn btn-outline btn-lg">Book a free 20-minute call</a></div>
+    <p class="save-f">No contract. Pause or cancel anytime. <a href="/#pricing">Compare all plans</a></p>
   </div>
-  <p class="tool-note" id="verdict"></p>
 </form>
-<h2>How the numbers work</h2>
-<p><strong>Project quote.</strong> Your total minutes, turned into finished hours, times the benchmark rate for the interactivity level you picked.</p>
-<p><strong>Subscription.</strong> One request is one module of up to about 15 minutes, so a 30-minute course counts as two. The calculator divides your requests by how many you expect to finish each month and multiplies by $3,500, the price of our Standard plan. Three a month is a cautious default. Our turnaround is 3 to 5 business days per request, but your review time and the queue also count.</p>
-<h2>What the benchmark says</h2>
-<div class="table-scroll"><table>
-<thead><tr><th>Interactivity</th><th>2010 benchmark, per finished hour</th><th>In 2025 dollars</th><th>Build hours per finished hour</th></tr></thead>
+
+<h2>What you get for the price</h2>
+<div class="table-scroll"><table class="vs">
+<thead><tr><th></th><th>Typical agency</th><th>Productiflow</th></tr></thead>
 <tbody>
-<tr><td>Level 1: read, click, quiz</td><td>$10,054</td><td>about $14,800</td><td>79</td></tr>
-<tr><td>Level 2: interactive practice</td><td>$18,583</td><td>about $27,400</td><td>184</td></tr>
-<tr><td>Level 3: simulations, branching</td><td>$50,371</td><td>about $74,400</td><td>490</td></tr>
+<tr><td>Price</td><td>A new quote for each project</td><td>Flat $3,500 a month</td></tr>
+<tr><td>Getting started</td><td>Discovery, proposal, contract</td><td>Subscribe and send your first request</td></tr>
+<tr><td>Changes</td><td>Often limited rounds, then change orders</td><td>Revisions until you're satisfied</td></tr>
+<tr><td>Plans change</td><td>Renegotiate the project</td><td>Reorder your list, pause, or cancel</td></tr>
 </tbody></table></div>
-<p class="src">Source: Chapman Alliance study (2010), with inflation-adjusted figures from <a href="https://trainingcost.com/elearning-development-cost">trainingcost.com</a>.</p>
-<p>Treat these as a starting point. The original study is from 2010, and tools have changed since. Vendors that publish 2026 prices tend to come in lower: Blue Carrot, for example, lists <a href="https://bluecarrot.io/blog/e-learning-content-development-cost-per-hour-explained/">about $10,000 to $20,000 per learning hour</a> depending on interactivity.</p>
-<h2>What pushes the price up</h2>
-<ul>
-<li><strong>Interactivity.</strong> The jump from level 2 to level 3 more than doubles the benchmark.</li>
-<li><strong>Messy source content.</strong> If experts still disagree about the process, someone has to sort that out before anything gets built.</li>
-<li><strong>Review rounds.</strong> Five reviewers who each comment separately cost more than one who collects the feedback.</li>
-<li><strong>Video and voice talent.</strong> Filming is often quoted separately.</li>
-</ul>
+
+<h2>Where these numbers come from</h2>
+<p><strong>Agency price.</strong> We used the low end of <a href="https://bluecarrot.io/blog/e-learning-content-development-cost-per-hour-explained/">one agency's published 2026 prices</a>: $2,500 for a short course, $5,000 for a full course, and $15,000 for an in-depth program. Many agencies charge more, and some charge less. If you have a real quote, use that.</p>
+<p><strong>Productiflow price.</strong> The Standard plan is $3,500 a month, and we expect to finish about three requests in that time. A short course is one request, a full course is two, and an in-depth program is four. Your actual pace depends on how complex the work is and how quickly you review it.</p>
 
 <h2>Common questions</h2>
-<h3>How much does one hour of custom eLearning cost?</h3>
-<p>The most-cited benchmark, adjusted to 2025 dollars, puts it at about $14,800 for basic content, $27,400 for interactive content, and $74,400 for simulations. Some vendors publish lower prices, around $10,000 to $20,000 per hour.</p>
-<h3>When is a subscription cheaper than a project quote?</h3>
-<p>When you have a steady list of courses. If you need one short course a year, a single project or a freelancer will usually cost less. If you have several to build, a flat monthly fee spreads across all of them.</p>
-<h3>Are there per-learner fees?</h3>
-<p>Not with Productiflow. You pay the monthly fee and receive the finished SCORM packages, with no per-seat licensing.</p>
+<h3>How much does custom eLearning cost?</h3>
+<p>At an agency, published 2026 prices start at about $2,500 for a short course, $5,000 for a full course, and $15,000 for an in-depth program. With Productiflow, you pay a flat $1,500 to $6,500 a month, depending on your plan.</p>
+<h3>What if I only need one short course?</h3>
+<p>A one-off project may cost less. The subscription pays off when you have a few things to build, and requests can include updates, job aids, and assessments as well as courses.</p>
+<h3>Do I pay for each employee who takes the course?</h3>
+<p>No. You pay the monthly fee and get the finished files. Train 10 people or 10,000 for the same price.</p>
+<h3>What happens when my list is done?</h3>
+<p>Cancel or pause. There's no contract, and the finished courses are yours to keep using.</p>
 
-      <hr class="post-divider" />
-      <div class="post-cta-block">
-        <p class="post-cta-label">Custom eLearning for a flat monthly fee. Pause or cancel anytime.</p>
-        <a href="/#pricing" class="btn btn-orange">See Pricing</a>
-      </div>
+      <aside class="cta-card">
+        <h2>Ready to get your first course built?</h2>
+        <p>Subscribe today and send your first request. Not sure yet? Talk it through with us on a free call.</p>
+        <ul class="cta-list"><li>Flat price from $1,500 a month, with no per-learner fees</li><li>Revisions until you're satisfied</li><li>No contract. Pause or cancel anytime</li></ul>
+        <div class="cta-row"><a href="/#pricing" class="btn btn-orange btn-lg">See plans and pricing</a><a href="https://calendar.app.google/dEnu5rEbyfc78Dqv7" target="_blank" rel="noopener" class="btn btn-outline btn-lg">Book a free 20-minute call</a></div>
+        
+      </aside>
     </div>
   </article>
   </main>
@@ -117,13 +124,30 @@
   <script>
   (function () {
     const $ = id => document.getElementById(id), money = x => '$' + Math.round(x).toLocaleString('en-US');
+    const PRICE = { a: 2500, b: 5000, c: 15000 }, REQ = { a: 1, b: 2, c: 4 }, FEE = 3500, PACE = 3;
+    const pl = (n, w) => n + ' ' + w + (n === 1 ? '' : 's');
     function go() {
-      const n = Math.max(1, +$('n').value || 1), m = Math.max(1, +$('m').value || 1), r = Math.max(1, +$('r').value || 1);
-      const hours = n * m / 60, project = hours * +$('l').value, req = n * Math.ceil(m / 15), months = Math.ceil(req / r), sub = months * 3500;
-      $('o1').textContent = money(project); $('o1s').textContent = hours.toFixed(1).replace('.0', '') + ' finished hour' + (hours === 1 ? '' : 's');
-      $('o2').textContent = money(sub); $('o2s').textContent = req + ' request' + (req > 1 ? 's' : '') + ' over ' + months + ' month' + (months > 1 ? 's' : '');
-      $('verdict').textContent = sub < project ? 'On these numbers, the subscription comes out ' + money(project - sub) + ' lower.' : 'On these numbers, a one-off project comes out lower. A subscription makes sense once you have more to build.';
+      let agency = 0, req = 0;
+      for (const k in PRICE) { const n = Math.min(99, Math.max(0, Math.floor(+$(k).value || 0))); agency += n * PRICE[k]; req += n * REQ[k]; }
+      const quote = +$('q').value.replace(/[^0-9.]/g, '') || 0;
+      if (quote) agency = quote;
+      $('al').textContent = quote ? 'Your agency quote' : 'Typical agency';
+      const months = Math.ceil(req / PACE), us = months * FEE, save = agency - us, max = Math.max(agency, us, 1);
+      $('ab').style.width = req ? agency / max * 100 + '%' : 0; $('pb').style.width = us / max * 100 + '%';
+      $('av').textContent = req ? money(agency) : '$0'; $('pv').textContent = money(us);
+      if (!req) { $('k').textContent = 'Add a course above'; $('s').textContent = 'to see your savings'; $('t').textContent = ''; return; }
+      const spare = months * PACE - req;
+      if (save > 0) {
+        $('k').textContent = 'With Productiflow, you\u2019d save about';
+        $('s').textContent = money(save);
+        $('t').textContent = 'That\u2019s ' + Math.round(save / agency * 100) + '% less. We\u2019d expect to finish this list in about ' + pl(months, 'month') + (spare ? ', with room for ' + pl(spare, 'more request') + '.' : '.');
+      } else {
+        $('k').textContent = 'For this list alone';
+        $('s').textContent = save < 0 ? 'an agency may cost less' : 'the cost is about the same';
+        $('t').textContent = spare ? 'Your ' + (months === 1 ? 'month' : 'subscription') + ' would have room for about ' + pl(spare, 'more request') + ' at no extra cost. Add what else you need and compare again.' : 'Add what else you need and compare again.';
+      }
     }
+    document.querySelectorAll('.stepper button').forEach(b => b.addEventListener('click', () => { const i = $(b.dataset.for); i.value = Math.min(99, Math.max(0, (+i.value || 0) + +b.dataset.d)); go(); }));
     $('calc').addEventListener('input', go); $('calc').addEventListener('submit', e => e.preventDefault()); go();
   })();
   </script>

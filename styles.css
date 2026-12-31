@@ -1037,3 +1037,6 @@ a { text-decoration: none; color: inherit; }
   color: rgba(247,244,239,0.75);
 }
 .footer-res a:hover { color: var(--cream); }
+
+.pricing-note { text-align: center; margin: 36px 0 0; font-size: 1rem; line-height: 1.6; color: var(--charcoal); }
+.pricing-note a { color: var(--blue); text-decoration: underline; }

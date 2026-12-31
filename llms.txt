@@ -15,7 +15,7 @@ One request is one module of up to about 15 minutes. Contact: hello@productiflow
 - [PowerPoint to eLearning](https://productiflow.com/powerpoint-to-elearning)
 
 ## Free tools
-- [eLearning cost calculator](https://productiflow.com/elearning-cost-calculator): compares benchmark project cost with a subscription
+- [eLearning cost calculator](https://productiflow.com/elearning-cost-calculator): compares published agency prices with a Productiflow subscription
 - [Training needs check](https://productiflow.com/training-needs-check): six questions to decide whether a course is the right fix
 
 ## Guides
